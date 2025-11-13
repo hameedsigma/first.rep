@@ -1,0 +1,149 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  background-color: rgb(74, 74, 74);
+}
+.container-navbar {
+    background-color: rgb(177, 171, 171);
+}
+div {
+  background-color: rgb(0, 0, 0);
+}
+.navigation-bar {
+  background-color: grey;
+  width: 100px;
+  heigth: 10vh;
+}
+
+.ul-navbar {
+  display: flex;
+  height: 9%;
+  justify-content: center;
+  alingn-items: center;
+}
+.li-navbar {
+    border: 3px solid rgb(0, 0, 0);
+    background-color: grey
+    list-style-type: none;
+    padding: 10px;
+    margin: 5px;;
+}
+.li-navbar:hover{
+  background-color: rgb(100, 100, 100);
+  transition: .5s aese-in-out;
+  transition-delay: .3s;
+  border-radius: 10px;
+}
+.a-navbar {
+  color: black;
+}
+
+.container-content1 {
+    display: flex;
+    height: 90vh;
+    background-color: rgb(76, 75, 77);
+    padding: 3%;
+    border: groove black;
+}
+.img-content {
+    width: 25%;
+    height: 80%;
+    position: relative;
+    left: 70%;
+    bottom: 70px;
+}
+
+.nama{
+  position: relative;
+  right: 150px;
+  top: 200px;
+  color: rgb(177, 171, 171)
+  
+
+}
+
+.paraghrap1{
+position: relative;
+right: 490px;
+top: 300px;
+color: rgb(177, 171, 171)
+}
+
+.paraghrap2{
+  position: relative;
+  right: 600px;
+  top: 300px;
+  color: rgb(177, 171, 171)
+}
+
+.container-about{
+  display: flex;
+    height: 90vh;
+    background-color: rgb(76, 75, 77);
+    padding: 3%;
+    border: groove black;
+  }
+
+  .about1{
+  position: relative;
+  left: 125px;
+  top: 00px;
+  color: rgb(177, 171, 171)
+  }
+  
+  .about2{
+  position: relative;
+  right: 50px;
+  top: 100px;
+  list-style-type: none;
+  color: rgb(177, 171, 171)
+  
+  }
+
+  .container-contact{
+  display: flex;
+     height: 90vh;
+    background-color: rgb(76, 75, 77);
+    padding: 3%;
+    border: groove black
+}
+
+.contact{
+  position: relative;
+  right: 1300px;
+  top: 300px;
+  list-style-type:none;
+  color: rgb(177, 171, 171)
+}
+
+.paraghrap-kontak1{
+  position: relative;
+  top: 100px;
+  right: 100px;
+  color: rgb(177, 171, 171);
+}
+.paraghrap-kontak2{
+  position: relative;
+  top: 150px;
+  right: 250px;
+  color: rgb(177, 171, 171);
+}
+
+.container-footer {
+    height: 30vh;
+    background-color: rgb(177, 171, 171);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: groove black;
+
+}
+.h1-footer {
+    font-style: initial;
+    font-size: medium;
+}
+
